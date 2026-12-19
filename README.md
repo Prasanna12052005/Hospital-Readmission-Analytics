@@ -32,16 +32,16 @@ This project analyzes hospital admissions, patient readmissions, hospital operat
 ## Power BI Dashboard Pages
 
 ### 1. Hospital Overview
-![Hospital Overview](Screenshots/01_Hospital_Overview.png)
+![Hospital Overview](Screenshots/Banking_overview_1.png)
 
 ### 2. Patient & Readmission Analysis
-![Readmission Analysis](Screenshots/02_Patient_Readmission_Analysis.png)
+![Readmission Analysis](Screenshots/patient_readmission_analysis_2.png)
 
 ### 3. Hospital Operations Analysis
-![Hospital Operations](Screenshots/03_Hospital_Operations.png)
+![Hospital Operations](Screenshots/Hospital_Analysis_3.png)
 
 ### 4. Financial Analysis
-![Financial Analysis](Screenshots/04_Financial_Analysis.png)
+![Financial Analysis](Screenshots/Financial_Analysis_4.png)
 
 ## Key Business Insights
 - The reported 30-day readmission rate is 15.53%.
